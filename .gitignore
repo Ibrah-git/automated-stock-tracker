@@ -1,0 +1,17 @@
+*.log
+*.bak
+*.swp
+*.swo
+*.swn
+*.swm
+abc.html
+abc.txt
+insertion.sql
+cotation*.txt
+cotation_ArclorMittal
+cotation_BureauVeritas
+cotation_Michelin
+cotation_Safran
+*.png
+__pycache__/
+*.pyc
