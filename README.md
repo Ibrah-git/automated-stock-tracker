@@ -43,3 +43,5 @@ Pipeline ETL (*Extract, Transform, Load*) automatisé sous Linux permettant de c
         │
         ├─► Export filtré par action et dates : expore_cotation.sh
         └─► Visualisation & Comparaison : tracer_courbe.py / comparer_action.py
+
+
